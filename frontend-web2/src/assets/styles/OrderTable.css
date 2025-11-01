@@ -1,0 +1,44 @@
+.order-dashboard {
+  background-color: #f9fafb;
+}
+
+.order-card-container {
+  border-radius: 16px;
+  border: none;
+}
+
+.order-table thead tr {
+  background-color: #f3f4f6;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.order-table tbody tr:hover {
+  background-color: #fdf5ef !important;
+}
+
+.table-header th {
+  font-weight: 600;
+  color: #e57308;
+}
+
+.badge {
+  font-size: 0.85rem;
+}
+
+button.btn-outline-info {
+  border-color: #17a2b8;
+  color: #17a2b8;
+}
+
+button.btn-outline-info:hover {
+  background-color: #17a2b8;
+  color: white;
+}
+
+button.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}

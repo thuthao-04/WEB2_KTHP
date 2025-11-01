@@ -1,0 +1,58 @@
+.admin-sidebar {
+  width: 320px;
+  min-height: 100vh;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding-top: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.admin-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #b9621f;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.admin-sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  margin: 6px 12px;
+  border-radius: 10px;
+  color: #555;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.admin-sidebar li:hover {
+  background-color: #f2f2ff;
+  color: #b3711b;
+}
+
+.admin-sidebar li.active {
+  background-color: #C68B59;
+  color: #fff;
+}
+
+.admin-sidebar li svg {
+  font-size: 18px;
+}
+.admin-sidebar.collapsed {
+  width: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}

@@ -1,0 +1,48 @@
+.revenue-dashboard {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.stat-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #4e73df, #224abe);
+}
+.bg-gradient-info {
+  background: linear-gradient(135deg, #36b9cc, #1a8fa6);
+}
+.bg-gradient-warning {
+  background: linear-gradient(135deg, #f6c23e, #dda20a);
+}
+.bg-gradient-danger {
+  background: linear-gradient(135deg, #e74a3b, #be2617);
+}
+
+.stat-card h6 {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.stat-card h3 {
+  margin-top: 5px;
+  font-weight: 700;
+}
+
+.chart-card {
+  border-radius: 16px;
+}
+.chart-card {
+  border-radius: 16px;
+  background-color: #ffffff;
+}
+
+.recharts-wrapper {
+  background-color: #f4f5f7;
+  border-radius: 12px;
+  padding: 10px;
+}
+

@@ -1,0 +1,108 @@
+/* 🌿 Modal quản lý người dùng (nâu cam #c48253) */
+.modal-content {
+  border-radius: 18px;
+  border: none;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  background-color: #faf7f5;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+.modal-header {
+  font-family: "Poppins", "Montserrat", sans-serif;
+  background-color: #c48253;
+  color: #fff;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  border-bottom: none;
+  padding: 1rem 1.25rem;
+}
+
+.modal-title {
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: 0.3px;
+}
+
+/* Label và input */
+.form-label {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  color: #2b2a4d;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.user-form-modal input,
+.user-form-modal select {
+  font-size: 0.95rem;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ebd2bf;
+  background-color: #fff;
+  transition: all 0.2s ease;
+}
+
+.user-form-modal input:focus,
+.user-form-modal select:focus {
+  border-color: #db9563;
+  box-shadow: 0 0 0 0.2rem rgba(219, 149, 99, 0.25);
+  outline: none;
+}
+
+.modal-footer {
+  background-color: #f8f0eb;
+  border-top: 1px solid #f9d6bb;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+  padding: 0.75rem 1.5rem;
+}
+
+.btn-primary {
+  background-color: #db9563;
+  border: none;
+  font-weight: 500;
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #ba6a32;
+  transform: translateY(-1px);
+}
+
+.btn-outline-secondary {
+  border: 1px solid #ebd2bf;
+  color: #3b3b70;
+  background-color: #f7f7ff;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #ebba97;
+  border-color: #db9563;
+}
+
+
+/* Alert */
+.alert-danger {
+  background-color: #fddede;
+  color: #a71f2f;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  padding: 10px 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+.product-form-modal .form-label {
+  font-weight: 500;
+  color: #2b2a4d;
+}
+
+.product-form-modal img-preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 6px;
+}

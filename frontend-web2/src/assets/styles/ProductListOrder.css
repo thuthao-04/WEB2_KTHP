@@ -1,0 +1,71 @@
+.product-card-layout {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.product-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.product-name {
+  font-weight: bold;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-grow: 1; 
+}
+
+.product-price {
+  color: #d37889;
+  font-weight: bold;
+  min-width: 80px;
+  text-align: right;
+}
+
+.product-status {
+  min-width: 80px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif; 
+  padding: 2px 4px; 
+  border-radius: 10px; 
+  background-color: #f0f0f0; 
+  font-size: 0.8rem;
+  margin-left: 70px;
+}
+
+
+
+.in-stock {
+  color: green;
+}
+
+.out-stock {
+  color: red;
+}
+
+.product-action {
+  width: 140px;
+  text-align: right;
+  
+}
+
+@media (max-width: 768px) {
+  .product-card-layout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .product-price,
+  .product-status,
+  .product-action {
+    text-align: left;
+    width: 100%;
+    margin-top: 5px;
+  }
+}

@@ -1,0 +1,83 @@
+/* ===== Phông chữ tổng thể ===== */
+body, .cafe-table-card {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Lưới hiển thị bàn ===== */
+.cafe-tables-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+  padding: 24px;
+}
+
+/* ===== Card bàn ===== */
+.cafe-table-card {
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.25s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 180px;
+  border: 1px solid #e0e0e0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.cafe-table-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+}
+
+/* ===== Màu nền theo trạng thái ===== */
+.cafe-table-card.available { background-color: #ffffff; }
+.cafe-table-card.occupied { background-color: #d7effb; }
+.cafe-table-card.reserved { background-color: #ffe8b3; }
+.cafe-table-card.paid { background-color: #baf7c2; }
+.cafe-table-card.canceled { background-color: #e4e4e4; }
+
+.cafe-table-status {
+  font-family: "Nunito";
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 4px;
+  letter-spacing: 0.3px;
+}
+
+.cafe-table-card.available .cafe-table-status { color: #2ecc71; }
+.cafe-table-card.occupied .cafe-table-status { color: #e67e22; }
+.cafe-table-card.reserved .cafe-table-status { color: #f39c12; }
+.cafe-table-card.paid .cafe-table-status { color: #27ae60; }
+.cafe-table-card.canceled .cafe-table-status { color: #7f8c8d; }
+
+.cafe-table-name {
+  font-family: " sans-serif";
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #2c3e50;
+  margin: 8px 0;
+  letter-spacing: 0.5px;
+}
+
+.cafe-table-capacity {
+  font-family: "Quicksand";
+  font-weight: 500;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1200px) {
+  .cafe-tables-grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 992px) {
+  .cafe-tables-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+  .cafe-tables-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .cafe-tables-grid { grid-template-columns: 1fr; }
+}

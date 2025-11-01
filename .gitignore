@@ -1,0 +1,36 @@
+node_modudles/
+target/
+.env
+*.log
+*.DS_Store
+*.iml
+
+
+# 💻 Frontend (React + Vite)
+
+dist/
+dist-ssr/
+coverage/
+.cache/
+.vite/
+vite.config.timestamp*
+
+
+# ⚙️ Backend (Java + Spring Boot)
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle folders
+.mvn/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+.settings/
+bin/
+
+
+

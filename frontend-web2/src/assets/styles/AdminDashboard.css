@@ -1,0 +1,11 @@
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f6f9;
+}
+
+.admin-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}

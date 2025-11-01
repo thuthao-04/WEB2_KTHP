@@ -1,0 +1,14 @@
+@import "./UserFormModal.css";
+
+.product-form-modal .form-label {
+  font-weight: 500;
+  color: #2b2a4d;
+}
+
+.product-form-modal img-preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 6px;
+}

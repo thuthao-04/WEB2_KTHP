@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./Cafe-management   
+    container_name: cafe_backend
+    ports:
+      - "8080:8080"
+    volumes:
+      - h2_data:/app/data  
+    restart: always
+
+  frontend:
+    build: ./frontend-web2    
+    container_name: cafe_frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: always
+
+volumes:
+  h2_data:

@@ -1,0 +1,32 @@
+.order-item-section {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+}
+
+.order-item-table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.order-item-table td {
+  vertical-align: middle;
+  font-size: 0.95rem;
+}
+
+.btn-add-item {
+  background-color: #c48253 !important;
+  border-color: #c48253 !important;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.btn-add-item:hover {
+  background-color: #b06d3f !important;
+}
+
+.order-item-table .text-danger {
+  color: #dc3545 !important;
+}
